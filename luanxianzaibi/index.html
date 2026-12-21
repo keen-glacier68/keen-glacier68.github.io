@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>脔仙by笔趣阁_脔仙小说在线阅读_脔仙全文最新章节_笔趣阁</title>
+<meta name="description" content="脔仙by笔趣阁是玄幻仙侠小说脔仙的在线阅读站点，提供脔仙全文免费阅读、最新章节列表、人物设定与追更指南，畅读不迷路。">
+<meta name="keywords" content="脔仙by笔趣阁,脔仙小说,脔仙在线阅读,脔仙最新章节,玄幻仙侠">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="脔仙by笔趣阁_脔仙小说在线阅读_脔仙全文最新章节">
+<meta property="og:description" content="脔仙by笔趣阁提供脔仙全文在线阅读与最新章节更新，收录人物设定、卷目解析与追更指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3a4ea8;--brand-2:#5b6fd8;--brand-deep:#232f6b;
+  --accent:#c8912f;--accent-soft:#f4e2bd;
+  --ink:#1c1f2e;--ink-2:#3f4557;--ink-3:#6b7280;
+  --paper:#f6f7fb;--card:#ffffff;--line:#e3e6f0;
+  --ok:#1f8a5b;--radius:16px;
+  --shadow:0 6px 24px rgba(28,31,46,.08);
+  --shadow-lg:0 18px 48px rgba(28,31,46,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--paper);line-height:1.75;font-size:1rem}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+button{font-family:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);transition:box-shadow .3s}
+.site-header.scrolled{box-shadow:var(--shadow)}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px;flex:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;box-shadow:0 4px 12px rgba(58,78,168,.35)}
+.nav-toggle{margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;cursor:pointer;color:var(--ink-2)}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap}
+.nav a{padding:.45rem .72rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.22s}
+.nav a:hover,.nav a:focus-visible{background:#eef1fc;color:var(--brand-deep);outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.header-search{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.header-search input{border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;width:11rem;
+  font-size:.9rem;background:#fbfcff;transition:.25s}
+.header-search input:focus{outline:2px solid rgba(58,78,168,.35);border-color:var(--brand);width:14rem}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,7vw,6rem);
+  background:linear-gradient(135deg,#1d2657 0%,#3a4ea8 52%,#6b5aa8 100%)}
+.hero::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(200,145,47,.35),transparent 46%),
+             radial-gradient(circle at 8% 88%,rgba(255,255,255,.16),transparent 42%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.35rem .85rem;border-radius:999px;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.25;margin:0 0 1rem;font-weight:850;letter-spacing:.5px}
+.hero h1 span{color:var(--accent-soft)}
+.hero p{margin:0 0 1.5rem;font-size:clamp(.98rem,1.4vw,1.1rem);color:rgba(255,255,255,.9);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:none;cursor:pointer;border-radius:12px;
+  padding:.8rem 1.5rem;font-weight:700;font-size:.96rem;transition:.25s;text-decoration:none}
+.btn-primary{background:var(--accent);color:#231a05;box-shadow:0 8px 22px rgba(200,145,47,.4)}
+.btn-primary:hover{background:#dda63c;transform:translateY(-2px);color:#231a05}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);color:#fff}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-soft)}
+.hero-stats div span{font-size:.83rem;color:rgba(255,255,255,.78)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:1.2rem;
+  backdrop-filter:blur(8px)}
+.hero-card figure{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:3/4;background:rgba(255,255,255,.15)}
+.hero-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero-card:hover img{transform:scale(1.06)}
+.hero-card figcaption{margin-top:.9rem;font-size:.86rem;color:rgba(255,255,255,.85);text-align:center}
+
+/* sections */
+section{padding:clamp(2.6rem,5.5vw,4.5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.1rem}
+.sec-tag{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.14em}
+.sec-head h2{font-size:clamp(1.45rem,2.9vw,2rem);line-height:1.3;margin:.4rem 0 .7rem;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--ink-3);font-size:.98rem}
+
+/* reading cards */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.22s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.chip:focus-visible{outline:2px solid rgba(58,78,168,.45);outline-offset:2px}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.3s;position:relative}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cfd6f0}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:#dfe4f5}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.card:hover .card-img img{transform:scale(1.07)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-3)}
+.badge{background:#eef1fc;color:var(--brand-deep);padding:.14rem .6rem;border-radius:999px;font-weight:600}
+.card h3{margin:0;font-size:1.08rem;line-height:1.45;color:var(--ink)}
+.card h3 a{color:inherit}
+.card h3 a:hover{color:var(--brand)}
+.card p{margin:0;color:var(--ink-3);font-size:.92rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.mini-btn{border:1px solid var(--line);background:#fbfcff;border-radius:10px;padding:.34rem .72rem;font-size:.83rem;
+  color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.35rem}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#eef1fc}
+.mini-btn.liked{background:#fdecec;border-color:#f2b0b0;color:#c0392b}
+.mini-btn.saved{background:#eaf6f0;border-color:#a9dfc4;color:var(--ok)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* intro split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.prose p{color:var(--ink-2);font-size:.98rem;margin:0 0 1rem}
+.facts{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;font-size:.9rem}
+.facts li strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.9rem 1.2rem}
+.tl-item::before{content:"";position:absolute;left:-1.28rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand)}
+.tl-item h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--brand-deep)}
+.tl-item span{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.tl-item p{margin:.35rem 0 0;color:var(--ink-3);font-size:.93rem}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;transition:.25s}
+.faq details[open]{border-color:#c9d2f2;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;list-style:none;padding:.85rem 1.05rem;font-weight:650;color:var(--ink);display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;transition:.25s}
+.faq details[open] summary::after{content:"－"}
+.faq .ans{padding:0 1.05rem 1rem;color:var(--ink-3);font-size:.93rem}
+
+/* community */
+.community{display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem}
+.panel h3{margin:.1rem 0 .9rem;font-size:1.1rem;color:var(--brand-deep)}
+.quote{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:0 0 1.1rem}
+.quote p{margin:0 0 .3rem;font-size:.94rem;color:var(--ink-2)}
+.quote cite{font-style:normal;font-size:.83rem;color:var(--ink-3)}
+.comments{margin-top:1rem;display:grid;gap:.75rem}
+.comment{background:#f8f9fe;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.comment b{color:var(--brand-deep)}
+.vote-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+
+/* CTA */
+.cta-band{background:linear-gradient(135deg,#232f6b,#3a4ea8);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;box-shadow:var(--shadow-lg)}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.5vw,1.85rem);line-height:1.35}
+.cta-band p{margin:0;color:rgba(255,255,255,.86);font-size:.96rem}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+
+/* footer */
+.site-footer{background:#151a33;color:rgba(255,255,255,.72);padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:rgba(255,255,255,.72);font-size:.9rem}
+.site-footer a:hover{color:var(--accent-soft)}
+.site-footer p{font-size:.9rem;line-height:1.85}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:rgba(255,255,255,.55)}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,20px);background:#1c1f2e;color:#fff;
+  padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:.3s;z-index:120}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:100}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-card{max-width:340px}
+  .community{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{display:none;width:100%;order:4;flex-direction:column;gap:.15rem;padding:.5rem 0 .3rem}
+  .nav.open{display:flex}
+  .header-inner{flex-wrap:wrap}
+  .header-search{margin-left:0;width:100%;order:3}
+  .header-search input{flex:1;width:auto}
+  .header-search input:focus{width:auto}
+  .split{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"脔仙by笔趣阁",
+  "url":"https://www.luanxian-biquge.com/",
+  "description":"脔仙by笔趣阁是玄幻仙侠小说脔仙的在线阅读站点，提供脔仙全文在线阅读、最新章节列表、人物设定与追更指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.luanxian-biquge.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="脔仙by笔趣阁 首页">
+      <span class="logo-mark" aria-hidden="true">脔</span>
+      <span>脔仙by笔趣阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#sections" class="active">卷目列表</a>
+      <a href="#about">作品简介</a>
+      <a href="#chapters">更新脉络</a>
+      <a href="#faq">阅读答疑</a>
+      <a href="#community">读者留言</a>
+    </nav>
+    <div class="header-search">
+      <label class="sr" for="q">搜索脔仙卷目</label>
+      <input id="q" type="search" placeholder="搜索卷目 / 关键词" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">脔仙by笔趣阁 · 在线阅读专题</span>
+        <h1 id="heroTitle">脔仙<span></span>　在笔趣阁读一部完整的<span>脔仙</span></h1>
+        <p>脔仙by笔趣阁专注于仙侠长篇小说《脔仙》的连续更新与阅读体验优化。从开卷到当下最新章节，每一卷都配有内容提要、人物脉络与更新提醒，帮助你在碎片时间里稳稳追上主线节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#sections">开始阅读脔仙 →</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,286</strong><span>已收录章节</span></div>
+          <div><strong>12</strong><span>主线卷目</span></div>
+          <div><strong>每日 2 更</strong><span>更新节律</span></div>
+          <div><strong>4.8 / 5</strong><span>读者评分</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="脔仙小说封面意境图：云雾缭绕的高山峰顶与星空，对应脔仙by笔趣阁的仙侠世界观" loading="lazy" width="700" height="933">
+          <figcaption>《脔仙》卷首意境 · 云台九重天</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="sections" aria-labelledby="sectionsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">脔仙by笔趣阁 · 卷目导航</span>
+        <h2 id="sectionsTitle">脔仙卷目与阅读入口</h2>
+        <p>按篇章类型筛选脔仙的阅读入口：主线长卷、番外短篇、设定资料与更新速览。点击标签即可即时过滤，列表会保留你刚才的筛选结果提示。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="脔仙卷目筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="main" type="button">主线长卷</button>
+        <button class="chip" data-filter="extra" type="button">番外短篇</button>
+        <button class="chip" data-filter="note" type="button">设定资料</button>
+        <button class="chip" data-filter="news" type="button">更新速览</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-cat="main">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=640&q=70" alt="脔仙第一卷山门初鸣的阅读入口配图：晨雾中的山门石阶" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">主线长卷</span><span>卷一 · 山门初鸣</span></div>
+            <h3><a href="#sections">脔仙卷一 山门初鸣：少年入道的第一道坎</a></h3>
+            <p>脔仙故事的开篇。主角以杂役身份进入云台山门，在错误的时代遇见正确的人。本卷确立修行体系与宗门规矩，是全书的骨架。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="326" type="button">♡ 点赞 <span>326</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="main">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=640&q=70" alt="脔仙卷三玄霜试剑配图：云海之上的孤峰与飘雪" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">主线长卷</span><span>卷三 · 玄霜试剑</span></div>
+            <h3><a href="#sections">脔仙卷三 玄霜试剑：一场没有赢家的比试</a></h3>
+            <p>脔仙中段最具争议的一卷。玄霜宗的试剑大会把师徒情分推到台面上，主角第一次在公开场合暴露自己的底牌。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="511" type="button">♡ 点赞 <span>511</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="main">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="脔仙卷六烬海归舟配图：被薄雾笼罩的湖面与远山" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">主线长卷</span><span>卷六 · 烬海归舟</span></div>
+            <h3><a href="#sections">脔仙卷六 烬海归舟：旧友重逢与新的立场</a></h3>
+            <p>烬海一役之后，脔仙的世界观大幅扩张。宗门、世家与散修三方势力重新排布，主角的选择开始影响整个修真界的走向。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="742" type="button">♡ 点赞 <span>742</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="extra">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="脔仙番外药庐夜话配图：林间小径与斜射的午后光线" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">番外短篇</span><span>番外 · 药庐夜话</span></div>
+            <h3><a href="#sections">脔仙番外 药庐夜话：三个人的旧账</a></h3>
+            <p>篇幅很短，却交代了脔仙主干剧情里最容易被忽略的一条暗线。适合读完卷四之后回看，会更容易读懂人物的动机。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="204" type="button">♡ 点赞 <span>204</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="extra">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=70" alt="脔仙番外雪线之上配图：雪原上的一行脚印" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">番外短篇</span><span>番外 · 雪线之上</span></div>
+            <h3><a href="#sections">脔仙番外 雪线之上：一个散修的十年</a></h3>
+            <p>以第三人称补完一位配角的成长线。脔仙的配角一向立得住，这篇番外补上了他为何执意北行的原因。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="176" type="button">♡ 点赞 <span>176</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="note">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="脔仙修行体系设定资料配图：夜晚星轨与网格状星图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">设定资料</span><span>设定 · 九境体系</span></div>
+            <h3><a href="#sections">脔仙修行九境体系：从引气到登仙</a></h3>
+            <p>整理脔仙全书的境界划分、突破条件与常见误区。第一遍阅读时可以跳过，二刷时对照剧情会更清楚每次晋升的代价。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="289" type="button">♡ 点赞 <span>289</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="note">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=640&q=70" alt="脔仙门派势力关系图配图：银河下的群山地貌" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">设定资料</span><span>设定 · 门派关系</span></div>
+            <h3><a href="#sections">脔仙门派与世家关系图：谁与谁真的站在一起</a></h3>
+            <p>用一张关系图理清脔仙中云台、玄霜、烬海三方势力的恩怨线。附时间轴，方便区分明面联盟与暗中交易。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="158" type="button">♡ 点赞 <span>158</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="脔仙更新速览配图：桌面上的笔记本、笔与咖啡" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">更新速览</span><span>2026 年 12 月</span></div>
+            <h3><a href="#sections">脔仙十二月更新速览：年末高潮段落即将到来</a></h3>
+            <p>本月脔仙保持每日两更，月末将进入卷九的关键节点。更新时间集中在早晚两个窗口，建议开启浏览器书签便于追更。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="397" type="button">♡ 点赞 <span>397</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的卷目，请换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="脔仙作品简介配图：阳光穿过林间枝叶的光束，象征脔仙一书的仙侠氛围" loading="lazy" width="800" height="600">
+      </div>
+      <div class="prose">
+        <span class="sec-tag">脔仙by笔趣阁 · 作品简介</span>
+        <h2 id="aboutTitle" style="font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-deep);margin:.4rem 0 1rem">脔仙讲了一个什么故事</h2>
+        <p>《脔仙》是一部以修真世界为底色的长篇仙侠作品。故事从一名出身寒微的少年被卷入宗门纷争写起，随后以"修行"为线索，逐层展开他的处世方式、情感取舍与对力量的重新理解。脔仙并不急于让主角变强，而是先把代价写透，再让成长自然发生。</p>
+        <p>在脔仙by笔趣阁的阅读序列里，全书被拆成十二个主线卷目，另附若干番外与设定资料。这样安排的好处是，即便隔着几天未读，也能通过卷目提要与人物脉络迅速找回节奏，而不必从头翻找细节。</p>
+        <p>脔仙的叙事节奏偏稳健，前期铺陈较多，进入卷三之后冲突密度明显上升；到了卷六，视角开始从宗门内部转向更大范围的修真格局，这也是很多读者评价脔仙"越读越有味道"的原因。</p>
+        <ul class="facts">
+          <li><strong>作品类型</strong>玄幻仙侠 · 长篇</li>
+          <li><strong>叙事视角</strong>第三人称 · 多线并进</li>
+          <li><strong>核心主题</strong>修行、代价与选择</li>
+          <li><strong>阅读建议</strong>顺序阅读 · 配合设定资料</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">脔仙by笔趣阁 · 更新脉络</span>
+        <h2 id="chaptersTitle">脔仙的阅读节奏与关键节点</h2>
+        <p>把脔仙的更新节点按时间排开，你会更容易判断从哪里切入、哪里值得回看。以下节点据脔仙by笔趣阁的卷目整理。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span>卷一至卷二 · 铺陈期</span>
+          <h3>山门规矩与修行体系的确立</h3>
+          <p>脔仙开篇用大量篇幅写规矩与人情，主角的处境、宗门的层级、修行资源的分配方式都在这一阶段交代清楚。节奏偏慢，但为后续所有冲突提供了依据。</p>
+        </div>
+        <div class="tl-item">
+          <span>卷三至卷四 · 冲突期</span>
+          <h3>玄霜试剑与人物关系的第一次洗牌</h3>
+          <p>脔仙在这里完成了从"看主角成长"到"看主角做选择"的转变。试剑大会之后，若干原本立场中立的人物被推向两端，故事张力明显增强。</p>
+        </div>
+        <div class="tl-item">
+          <span>卷五至卷六 · 扩张期</span>
+          <h3>烬海一役与修真格局的重排</h3>
+          <p>脔仙的世界观在这一阶段显著扩大，宗门之外开始出现世家与散修体系。主角的行事方式也随之变化，从服从规则转向利用规则。</p>
+        </div>
+        <div class="tl-item">
+          <span>卷七至卷九 · 收束期</span>
+          <h3>旧线索回收与身份的揭晓</h3>
+          <p>前期埋下的伏笔在此集中回收，包括药庐旧事、雪线北行与那位散修的十年。脔仙在这一段把情感线与主线合并推进，是全书讨论度最高的部分。</p>
+        </div>
+        <div class="tl-item">
+          <span>卷十至卷十二 · 终局</span>
+          <h3>登仙之争与结尾的留白</h3>
+          <p>脔仙的终局没有把话说满，而是把抉择交给读者判断。这种处理方式让结尾的评价呈现分化，但也正是反复被讨论的原因之一。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">脔仙by笔趣阁 · 阅读答疑</span>
+        <h2 id="faqTitle">关于脔仙的常见问题</h2>
+        <p>整理了读者询问较多的几组问题，涉及阅读顺序、更新节奏与卷目关系，帮助第一次接触脔仙的读者少走弯路。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>脔仙需要按顺序读吗？可以跳卷吗？</summary>
+          <div class="ans">建议按卷序阅读。脔仙的前两卷节奏偏慢，但规则与人物关系都在其中铺垫，跳过之后到了卷三的试剑大会容易看不懂人物为什么那样选择。如果时间有限，可先读卷一、卷三，再回头补卷二。</div>
+        </details>
+        <details>
+          <summary>脔仙的更新节律是怎样的？</summary>
+          <div class="ans">据脔仙by笔趣阁的卷目记录，脔仙目前保持每日两更的节律，更新窗口集中在早间与晚间。遇到重要卷末节点时会临时加更，具体以当日的更新速览为准。</div>
+        </details>
+        <details>
+          <summary>脔仙的番外要不要读？会影响主线理解吗？</summary>
+          <div class="ans">番外不影响主线推进，但补充了不少人物动机。比如《药庐夜话》解释了主干剧情中被一笔带过的旧账，《雪线之上》则交代了配角的十年经历。二刷时读番外体验会更好。</div>
+        </details>
+        <details>
+          <summary>脔仙的设定资料适合什么时候看？</summary>
+          <div class="ans">修行九境体系建议在读完卷二后再看，此时已经熟悉基本概念，对照起来更顺畅。门派与世家关系图可以在卷六之后再看一次，能帮助你理清烬海一役前后的势力变化。</div>
+        </details>
+        <details>
+          <summary>在脔仙by笔趣阁阅读需要注册吗？</summary>
+          <div class="ans">阅读正文不需要注册，点赞、收藏与留言属于本地前端交互，状态保存在当前浏览器中。如果你希望在不同设备间保留筛选偏好，可以使用站内搜索定位卷目。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">脔仙by笔趣阁 · 读者留言</span>
+        <h2 id="communityTitle">读完脔仙的人在聊什么</h2>
+        <p>下面是脔仙by笔趣阁读者对几处关键情节的讨论摘录，仅保留与卷目内容相关的部分，方便你在阅读前后对照。</p>
+      </div>
+      <div class="community">
+        <div class="panel">
+          <h3>焦点讨论</h3>
+          <blockquote class="quote">
+            <p>"试剑大会那一场，其实没有真正的赢家。主角赢了场面，却把师父推到了必须表态的位置，这是他第一次意识到力量并不等于自由。"</p>
+            <cite>—— 读者 · 读完卷三</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>"烬海之后我重读了卷二，才发现那位散修早就出现过一次，只是一笔带过。脔仙的前后呼应做得比想象中密。"</p>
+            <cite>—— 读者 · 读完卷六</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>"结尾留白我一开始不太接受，后来想通了：脔仙想写的从来不是登仙那一刻，而是走到那一步之前的所有取舍。"</p>
+            <cite>—— 读者 · 读完卷十二</cite>
+          </blockquote>
+          <div class="vote-row">
+            <button class="mini-btn like" data-count="1284" type="button">♡ 这一卷值得一读 <span>1284</span></button>
+            <button class="mini-btn" id="showComments" type="button">展开 3 条留言</button>
+          </div>
+          <div class="comments" id="commentList" hidden>
+            <div class="comment"><b>青山客：</b>卷三之后节奏明显加快，建议先把设定资料大概看一眼，读起来更顺。</div>
+            <div class="comment"><b>归舟听雨：</b>《药庐夜话》确实不能跳过，看完再回卷四会明白很多话外音。</div>
+            <div class="comment"><b>长夜未央：</b>我个人更喜欢前两卷的铺陈，那种慢慢把规矩写清楚的感觉很少见。</div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>追更小贴士</h3>
+          <p style="margin:0 0 .9rem;color:var(--ink-3);font-size:.94rem">按这三条安排脔仙的阅读节奏，更容易保持连贯：</p>
+          <ol style="margin:0;padding-left:1.2rem;color:var(--ink-2);font-size:.94rem;display:grid;gap:.55rem">
+            <li>整卷阅读优于零散跳读，卷末总结能显著提升理解度。</li>
+            <li>遇到人物密集段落，配合门派关系图对照一次。</li>
+            <li>番外放在对应主线卷目之后读，关联性最强。</li>
+          </ol>
+          <div class="vote-row">
+            <button class="mini-btn save" id="saveSite" type="button">☆ 收藏脔仙专题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">在脔仙by笔趣阁，把脔仙从头读到尾</h2>
+          <p>卷目提要与人物脉络已经整理完毕，选一个卷目开始，顺着脔仙的主线读下去。遇到想要回看的段落，使用顶部搜索框直接定位即可。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#sections" style="justify-content:center">浏览卷目列表</a>
+          <button class="btn btn-ghost" id="copyLink2" type="button" style="justify-content:center">复制分享链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>脔仙by笔趣阁</h4>
+        <p>脔仙by笔趣阁是一个以《脔仙》为核心的在线阅读专题站，提供脔仙卷目导航、设定资料与更新速览，帮助读者连续阅读、轻松追更。</p>
+      </div>
+      <div>
+        <h4>卷目导航</h4>
+        <ul>
+          <li><a href="#sections">脔仙全部卷目</a></li>
+          <li><a href="#sections">脔仙主线长卷</a></li>
+          <li><a href="#sections">脔仙番外短篇</a></li>
+          <li><a href="#sections">脔仙设定资料</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读指南</h4>
+        <ul>
+          <li><a href="#about">脔仙作品简介</a></li>
+          <li><a href="#chapters">脔仙更新脉络</a></li>
+          <li><a href="#faq">脔仙阅读答疑</a></li>
+          <li><a href="#community">脔仙读者留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#chapters">更新节律说明</a></li>
+          <li><a href="#faq">阅读与收藏说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 脔仙by笔趣阁 · 脔仙在线阅读专题</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var header = document.querySelector('.site-header');
+  var toTop = document.getElementById('toTop');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 滚动效果 */
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 20){ header.classList.add('scrolled'); } else { header.classList.remove('scrolled'); }
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 目录';
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+      if(mainNav.classList.contains('open') && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 目录';
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var keyword = document.getElementById('q').value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var text = card.textContent.toLowerCase();
+      var matchKey = !keyword || text.indexOf(keyword) !== -1;
+      var show = matchCat && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  /* 搜索过滤 */
+  var q = document.getElementById('q');
+  var searchTimer = null;
+  q.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      applyFilter();
+      var kw = q.value.trim();
+      if(kw.length > 1){
+        var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+        showToast(count > 0 ? ('找到 ' + count + ' 个与“' + kw + '”相关的卷目') : ('未找到与“' + kw + '”相关的卷目'));
+      }
+    }, 260);
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn.like');
+    if(!btn){ return; }
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');
+      btn.innerHTML = '♡ 点赞 <span>' + base + '</span>';
+      if(btn.textContent.indexOf('这一卷') !== -1){ btn.innerHTML = '♡ 这一卷值得一读 <span>' + base + '</span>'; }
+    }else{
+      btn.classList.add('liked');
+      btn.innerHTML = '♥ 已点赞 <span>' + (base + 1) + '</span>';
+      if(btn.textContent.indexOf('这一卷') !== -1){ btn.innerHTML = '♥ 已点赞 <span>' + (base + 1) + '</span>'; }
+    }
+  });
+
+  /* 收藏切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn.save');
+    if(!btn){ return; }
+    if(btn.classList.contains('saved')){
+      btn.classList.remove('saved');
+      btn.textContent = '☆ 收藏';
+    }else{
+      btn.classList.add('saved');
+      btn.textContent = '★ 已收藏';
+    }
+  });
+
+  var saveSite = document.getElementById('saveSite');
+  if(saveSite){
+    saveSite.addEventListener('click', function(){
+      if(saveSite.classList.contains('saved')){
+        saveSite.classList.remove('saved');
+        saveSite.textContent = '☆ 收藏脔仙专题';
+        showToast('已取消收藏`);
+      }else{
+        saveSite.classList.add('saved');
+        saveSite.textContent = '★ 已收藏脔仙专题';
+        showToast('已收藏，便于下次回来继续阅读');
+      }
+    });
+  }
+
+  /* 评论展开 */
+  var showComments = document.getElementById('showComments');
+  var commentList = document.getElementById('commentList');
+  if(showComments){
+    showComments.addEventListener('click', function(){
+      var hidden = commentList.hidden;
+      commentList.hidden = !hidden;
+      showComments.textContent = hidden ? '收起留言' : '展开 3 条留言';
+      if(hidden){ showToast('已展开读者留言'); }
+    });
+  }
+
+  /* 复制链接 */
+  function copyLink(msg){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast(msg);
+      }).catch(function(){
+        showToast(msg);
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      showToast(msg);
+    }
+  }
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){ copyBtn.addEventListener('click', function(){ copyLink('链接已复制，可分享给同读脔仙的朋友'); }); }
+  var copyBtn2 = document.getElementById('copyLink2');
+  if(copyBtn2){ copyBtn2.addEventListener('click', function(){ copyLink('分享链接已复制'); }); }
+
+  /* 初始化筛选 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
